@@ -14,7 +14,7 @@ Depois de horas no tablet, Nanda, de 8 anos, sente tudo ao mesmo tempo e descobr
 
 **Seu filho aprende:** dar nome ao que sente, técnicas simples para se acalmar, pedir desculpas, empatia e hábitos saudáveis com menos telas.
 
-## Meu Pão Diário com Jesus 2027
+## Meu Dia com Jesus (Edição 2027)
 **52 lições semanais para crianças** · Infantil 5 e Fundamental 1
 
 Um devocional para acompanhar a criança durante todo o ano de 2027, uma lição por semana. Cada lição traz versículo, história bíblica contada na linguagem da criança, reflexão, oração, atividade prática e uma pergunta para conversar em família. Os temas do ano vão de "Conhecendo a Deus, nosso Pai" e "Jesus, o melhor amigo" a Páscoa, oração, família, bondade, heróis da Bíblia, perdão, gratidão e Natal. Os pequenos do Infantil 5 ouvem a história lida pelos pais, e as crianças do Fundamental 1 já leem sozinhas.
