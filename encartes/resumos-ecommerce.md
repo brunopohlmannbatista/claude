@@ -27,3 +27,10 @@ Um devocional para acompanhar a criança durante todo o ano de 2027, uma lição
 Davi, 13 anos, é o escoteiro que decorou o manual inteiro e nunca testou nada. Quando o apocalipse zumbi começa, o plano A do manual falha e ele precisa descobrir o plano B, o da prática. Ao lado da cética Lia, que sempre pergunta "isso é dado ou palpite?", e do vira-lata Bolota, Davi atravessa a cidade de Arrecife entre comédia e suspense. Cada capítulo termina com o Manual do Davi: lições reais de sobrevivência, como primeiros socorros, água potável, fogo, orientação e bichos perigosos de verdade, que servem também para emergências da vida real.
 
 **Seu filho aprende:** primeiros socorros, orientação, ciência aplicada, pensamento crítico e trabalho em equipe, com uma história que dá vontade de ler.
+
+## Meu Tempo com Jesus
+**Devocional com áudio** · 52 semanas · 15 × 21 cm, capa mole, 160 páginas
+
+A história que a criança ouve, pinta e escreve. Cada semana abre com uma ilustração em feltro e um QR code: a criança aponta o celular e ouve a narração da semana, a história do versículo contada para ela em cerca de 2 minutos, direto no site, sem aplicativo nem cadastro. Depois vem uma folha para escrever o versículo e a lição e um desenho para colorir. O mesmo caminho se repete nas 52 semanas, com 12 temas ao longo do ano: de "Conhecendo a Deus" e "Jesus, o melhor amigo" à Páscoa, heróis da Bíblia, perdão, gratidão e Natal. Sem tela: o celular só toca o áudio.
+
+**Seu filho aprende:** a ouvir e guardar um versículo por semana, a orar e criar uma rotina com Deus, com valores como bondade, perdão e gratidão, pintando e escrevendo.

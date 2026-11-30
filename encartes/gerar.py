@@ -46,6 +46,17 @@ LIVROS = [
            ("🤝","Trabalho em equipe","Ninguém sobrevive sozinho, nem no apocalipse.")],
   ganha=["Gosto pela leitura","Calma na emergência","Raciocínio crítico","Coragem com responsabilidade"],
   frase="O plano A é o do manual. O plano B é o que funciona na prática."),
+ dict(slug="meu-tempo-com-jesus", titulo="Meu Tempo com Jesus", sub="A história que a criança ouve, pinta e escreve.",
+  tipo="Devocional com áudio", idade="52 semanas, o ano inteiro", emoji="", bg="#1f5fa8", bg2="#143f73", acc="#ffd23f", acc2="#ff8a7a", ink="#ffffff", card="#2a6cb8",
+  chamada="Toda semana, a criança aponta o celular e ouve a história do versículo, contada para ela em 2 minutos.",
+  aprende=[("🎧","Ouvir a Palavra","Uma narração por semana, pelo QR code, sem aplicativo nem cadastro."),
+           ("📖","Um versículo por semana","Versículo repetido, versículo guardado no coração."),
+           ("🎨","Pintar e escrever","Uma folha para o versículo e um desenho para colorir."),
+           ("🗓️","Rotina com Deus","O mesmo caminho nas 52 semanas: olhar, ouvir, escrever."),
+           ("💛","Valores para a vida","Bondade, amizade, obediência, perdão e gratidão."),
+           ("🦁","Heróis da Bíblia","Histórias de coragem e fé ao longo do ano.")],
+  ganha=["Hábito devocional","Versículos na memória","Atenção e escuta","Criatividade"],
+  frase="Uma semana, três páginas: olhar e ouvir, escrever, pintar."),
 ]
 
 TPL = open(OUT/"modelo.html", encoding="utf-8").read()
