@@ -1,0 +1,15 @@
+Use @imagem1 Considere o storyboard como o projeto oficial e aprovado pelo diretor para a sequência. Trate cada painel do storyboard como uma tomada consecutiva dentro de uma única sequência cinematográfica. Siga a ordem dos painéis exatamente e não crie tomadas alternativas. Não renderize a folha do storyboard em si. Preserve o posicionamento da câmera, o enquadramento, a intenção da lente, a escala da tomada, a direção dos personagens, a direção da cena, a geografia do ambiente, a disposição dos objetos de cena, a coreografia da ação, a continuidade e a escalada emocional mostradas no storyboard. O storyboard é a principal fonte de verdade para a narrativa visual. Recrie a sequência filmada implícita nos painéis, em vez da arte física do storyboard.
+Use os detalhes de identidade neste prompt como referência de personagem: uma barata marrom-escura comum de antenas longas; uma mulher de 40 a 50 anos com coque baixo, avental curto, moletom, chinelos de dedo e luvas amarelas de lavar louça.
+AMBIENTE: cozinha residencial pequena à noite; fogão à esquerda, pia e janela ao fundo, geladeira à direita, cadeira de madeira no primeiro plano direito, piso de lajotas, luz fluorescente única no teto. A barata sempre se move da esquerda para a direita. O prato quebra no P05 e fica no chão até o fim.
+ORIENTAÇÃO EMOCIONAL: Valência: neutra e doméstica no início, caindo para medo cômico e terminando em pavor não resolvido. Ativação: muito baixa, subindo em degraus até o pico no voo da barata e ficando alta no final. Corpo dela vai de relaxado a encolhido; câmera cada vez mais baixa.
+ESTILO VISUAL: live-action cinematográfico de comédia de terror, luz fluorescente fria com sombras duras, paleta verde-acinzentada com amarelo quente das luvas, granulação fina, texturas realistas.
+ÁUDIO: Sem música de fundo ou trilha sonora. Use apenas ambiência diegética, efeitos sonoros, impactos, texturas e silêncio.
+PAINEL DE PASSOS:
+P01: Plano geral fixo da cozinha; a mulher lava louça de costas, e no canto esquerdo a barata sai de baixo do fogão. Zumbido da lâmpada.
+P02: Macro rente ao piso; as antenas tremem e a barata avança sobre as lajotas. Cliques minúsculos das patas.
+P03: Câmera baixa acompanha lateralmente a barata correndo pelo piso até o chinelo da mulher.
+P04: Close no rosto da mulher, prato na mão; ela olha para baixo e congela.
+P05: Plano geral baixo, câmera na mão; ela grita, o prato cai e se estilhaça, ela sobe na cadeira. Estrondo de cerâmica.
+P06: Macro em contra-plongée; a barata para, ergue o corpo e abre as asas translúcidas. Silêncio súbito.
+P07: A barata decola em direção à mulher, câmera sobe rápido; ela arranca o chinelo do pé e ergue o braço. Zumbido de asas, grito curto.
+P08: Mesmo plano geral do início, câmera mais baixa; a chinelada acerta o chão vazio e a barata desliza para baixo da geladeira; só as antenas aparecem no escuro. Tapa seco, respiração ofegante.

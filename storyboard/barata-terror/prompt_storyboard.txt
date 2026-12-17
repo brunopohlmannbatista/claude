@@ -1,0 +1,48 @@
+Criar uma imagem 16:9.
+[CARTÃO DO PROJETO]
+Crie um cabeçalho compacto e com design elegante, não uma tabela.
+TÍTULO: A BARATA — O TERROR DA DONA DE CASA
+LINHA META: suspense cômico / terror doméstico / escalada rápida
+PRIORIDADE: leitura clara da barata pequena versus a dona de casa enorme e apavorada, mesma cozinha do início ao fim
+MICRO BRIEF: à noite, uma barata sai de baixo do fogão, atravessa a cozinha, alcança o pé da dona de casa, abre as asas e voa; o chinelo erra e a barata some debaixo da geladeira.
+[CABEÇALHO DE CONTINUIDADE]
+ID DA SEQUÊNCIA: BARATA_COZINHA_SEQ01
+PRIORIDADE DE REFERÊNCIA: a referência de identidade controla rosto, corpo, figurino e proporções; este storyboard controla apenas encenação, movimento, geografia e continuidade.
+[PACOTE DE CENAS]
+PREMISSA: uma barata atravessa a cozinha e transforma uma noite tranquila de louça em pânico total.
+LOCALIZAÇÃO: cozinha residencial pequena, noite; pia com janela ao fundo centro, fogão à esquerda, geladeira à direita, cadeira de madeira junto à mesa no primeiro plano direito, piso de lajotas quadradas, luz única de teto.
+INÍCIO -> FIM: C2 lavando louça de costas, calma; C1 escondida sob o fogão -> C2 em pé sobre a cadeira com o chinelo erguido, prato quebrado no chão; C1 some sob a geladeira, só as antenas aparecem.
+CADEIA DE AÇÕES: C1 sai de baixo do fogão -> antenas tremem no piso -> C1 corre pelas lajotas até o chinelo de C2 -> C2 olha para baixo e congela -> C2 grita, prato cai e quebra, C2 sobe na cadeira -> C1 para e abre as asas -> C1 voa em direção a C2, C2 arranca o chinelo do pé -> chinelada erra, C1 entra sob a geladeira.
+ESTADO DO PROP/EFEITO: prato inteiro na mão de C2 (P01-P04) -> prato quebrado no chão (P05-P08); chinelo no pé esquerdo de C2 (P01-P06) -> chinelo na mão direita (P07-P08); cadeira vazia (P01-P04) -> C2 em pé sobre ela (P05-P08); asas de C1 fechadas (P01-P05) -> abertas (P06-P07) -> fechadas (P08).
+LEITURA OBRIGATÓRIA: o contraste de escala — inseto minúsculo no chão, humana gigante paralisada de medo.
+[HIGIENIZAÇÃO DE PERSONAGENS]
+C1: barata marrom-escura comum, corpo oval achatado, antenas longas, seis patas finas, movimento rápido em zigue-zague.
+C2: mulher adulta de 40 a 50 anos, cabelo preso em coque baixo, avental curto sobre camiseta e calça de moletom, chinelos de dedo, luvas de lavar louça amarelas; postura relaxada no início, depois corpo encolhido e braços erguidos.
+Remova características contraditórias, psicologia invisível, detalhes excessivos no figurino e histórias de fundo que não podem aparecer em um único quadrinho.
+[CONSISTÊNCIA DE IDENTIDADE]
+Mantenha C1 e C2 idênticos em todos os painéis: mesma silhueta, mesmo avental, coque, luvas e chinelos de C2; mesmo tamanho e forma de C1. C1 sempre entra pela esquerda (fogão) e sai pela direita (geladeira). C2 sempre entre a pia e a cadeira. Não redesenhe, não envelheça, não caricature nem mescle personagens.
+[PUREZA DO STORYBOARD]
+As imagens dos painéis são esboços monocromáticos em tons de cinza claro, com poucos detalhes e apenas elementos visuais. Coloque os números dos painéis, os nomes das cenas e as etiquetas das lentes na faixa de cabeçalho externa a cada imagem. Não inclua cores, rótulos, setas, legendas, subtítulos, logotipos, marcas d'água, marcas de tempo, diagramas, elementos de interface do usuário, poses fantasmas, corpos duplicados ou sobreposições técnicas dentro dos painéis. Uma única barata e uma única C2 por painel; sem linhas de movimento.
+[REGRA DO TIRO MESTRE]
+P01 mostra a cozinha inteira: fogão à esquerda, pia e janela ao fundo, geladeira à direita, cadeira no primeiro plano direito, C2 na pia, C1 surgindo sob o fogão. Todos os planos seguintes preservam essa geografia e a direção esquerda-para-direita da barata.
+[ARCO EMOCIONAL]
+calma doméstica -> ameaça minúscula -> aproximação -> congelamento -> pânico -> ameaça maior -> contra-ataque -> pavor não resolvido. Mostre por postura (ombros soltos -> corpo encolhido -> braços erguidos), distância entre C1 e C2 diminuindo, linha do olhar de C2 descendo para o chão e enquadramento cada vez mais baixo e apertado.
+[ESTILIZAR TRAVAS]
+BLOQUEIO DE ESTILO: vídeo final em live-action cinematográfico de comédia de terror; luz fluorescente fria e única do teto, sombras duras, paleta verde-acinzentada com toques amarelos quentes das luvas, granulação leve, lente baixa ao nível do chão para o ponto de vista da barata.
+BLOQUEIO DE EFEITO: sem efeitos mágicos; apenas cacos de cerâmica realistas, asas translúcidas da barata, poeira leve no piso.
+BLOQUEIO DE AMBIENTE: cozinha realista e comum, sem desvio para desenho animado; mesmas lajotas, mesma luz de teto, mesma posição de móveis em todos os painéis.
+[BLOQUEIO DE CONTINUIDADE ESPACIAL]
+P01 e P08 compartilham o mesmo layout e o mesmo eixo de câmera; P08 não é um novo plano geral, é o mesmo enquadramento do P01 com a câmera um pouco mais baixa. Âncoras fixas: fogão à esquerda, pia e janela ao fundo centro, geladeira à direita, cadeira primeiro plano direito, luz única no teto. Únicas mudanças permitidas: pose de C2, posição de C1, prato quebrado no chão, chinelo na mão de C2.
+[TIRA DO DIRETOR]
+Painel inferior com trilhas de animatic alinhadas às colunas do painel. Trilhas: LINHA DE RITMO, TRAJETÓRIA DA CÂMERA, TRAJETÓRIA DA AÇÃO, TRILHA RITMO, MAPA DE ESCALONAMENTO, TRILHA DE ESTADO, TRILHA DE ESTILO. Use planos de câmera curtos, linhas finas, blocos de ritmo, pequenas barras de intensidade e rótulos de uma a três palavras. Sem segundos ou marcações de tempo.
+Formato RHYTHM TRACK: `RHY P##: [segurar|revelação lenta|construir|explosão|impacto|pausa|recuperar|golpe final] / [bloco curto|bloco médio|bloco longo] / [batida limpa|batida combinada|batida esmagadora|batida sustentada|batida chicote]`.
+Formato do MAPA DE ESCALADA: `ESC P##: [L1 calma|L2 tensão|L3 subida|L4 surto|L5 pico] / [plano|subida|pico|queda|liberação|não resolvido]`.
+CABEÇALHOS DO PAINEL: P01 / 24mm grande angular / Cozinha mestre -> P02 / inserção macro / Antenas -> P03 / 35mm baixo / Travessia -> P04 / 85mm retrato / Congela -> P05 / 24mm grande angular / Grito -> P06 / inserção macro / Asas -> P07 / 35mm baixo / Voo -> P08 / 24mm grande angular / Fuga
+PLANO DE CÂMERA + LENTE: P01 plano geral fixo 24mm -> P02 macro ao nível do piso -> P03 rastreamento lateral rente ao chão 35mm -> P04 close-up de reação 85mm, aproximação lenta -> P05 plano geral baixo 24mm, câmera na mão -> P06 macro contra-plongée -> P07 35mm baixo, panorâmica rápida para cima -> P08 mesmo eixo do P01, mesma 24mm, câmera mais baixa
+CAMINHO DA AÇÃO: P01 C2 lava louça, C1 sai do fogão -> P02 antenas tremem -> P03 C1 corre até o chinelo -> P04 C2 olha para baixo e congela -> P05 C2 grita, prato cai, sobe na cadeira -> P06 C1 para e abre as asas -> P07 C1 voa, C2 arranca o chinelo -> P08 chinelada erra, C1 some sob a geladeira
+FAIXA RITMO: RHY P01: segurar / bloco longo / batida limpa -> RHY P02: revelação lenta / bloco curto / batida sustentada -> RHY P03: construir / bloco médio / batida limpa -> RHY P04: pausa / bloco curto / batida sustentada -> RHY P05: explosão / bloco curto / batida esmagadora -> RHY P06: pausa / bloco curto / batida sustentada -> RHY P07: explosão / bloco curto / batida chicote -> RHY P08: golpe final / bloco médio / batida esmagadora
+MAPA DE ESCALAÇÃO: ESC P01: L1 calma / plano -> ESC P02: L2 tensão / subida -> ESC P03: L2 tensão / subida -> ESC P04: L3 subida / subida -> ESC P05: L4 surto / pico -> ESC P06: L3 subida / queda -> ESC P07: L5 pico / pico -> ESC P08: L4 surto / não resolvido
+RASTREAMENTO DE ESTADOS: P01 prato inteiro, chinelo no pé, C1 esquerda -> P02 C1 no piso, asas fechadas -> P03 C1 centro, indo à direita -> P04 C1 no chinelo, prato na mão -> P05 prato quebrado, C2 na cadeira -> P06 asas abertas -> P07 C1 no ar, chinelo na mão -> P08 C1 sob a geladeira, antenas visíveis
+TRILHA DE ESTILO: P01 fluorescente fria -> P02 piso granulado -> P03 sombra dura rente -> P04 luvas amarelas -> P05 cacos brilhantes -> P06 asas translúcidas -> P07 contraluz do teto -> P08 escuro sob a geladeira
+[SEQUÊNCIA]
+Grade: 8 painéis em grade 4x2, leitura da esquerda para a direita e de cima para baixo, todos na mesma cozinha, abrindo e fechando com o mesmo plano geral fixo.
